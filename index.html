@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="nmkheet" href="nmk.html" />
+    <title>the better</title>
+</head>
+<body>
+    
+    <h1>restaurant</h1>
+
+    
+    <pre>
+        <form>
+           <ul class="be">
+                                    <li >  <label  style="font-size:20px ;">gmail</label  > <input id="gmail" type="gmail"  >   </li>
+             
+                                 <li > <label  style="font-size: 20px;">phone number</label><input id="password" type="password"></li>
+            
+               <li>              <input type="submit"></li>
+      </ul>  </form></pre>
+    
+      <script>
+        document.querySelector("form").addEventListener("submit", function(e) {
+        
+            const emailField = document.getElementById("gmail");
+            const phoneField = document.getElementById("password"); // على حسب اسمك أنت، عدّله لو تريد
+        
+            const email = emailField.value.trim();
+            const phone = phoneField.value.trim();
+        
+            let hasError = false;
+        
+            // ******** 1) التحقق من صحة الإيميل ********
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        
+            if (!emailPattern.test(email)) {
+                emailField.style.border = "2px solid red";
+                hasError = true;
+            } else {
+                emailField.style.border = "2px solid #ccc";
+            }
+        
+            // ******** 2) التحقق من صحة رقم الهاتف ********
+            const phonePattern = /^[0-9]{11}$/; // رقم مصري 11 رقم
+        
+            if (!phonePattern.test(phone)) {
+                phoneField.style.border = "2px solid red";
+                hasError = true;
+            } else {
+                phoneField.style.border = "2px solid #ccc";
+            }
+        
+            // ******** منع تسجيل الدخول ********
+            if (hasError) {
+                e.preventDefault();
+                alert("من فضلك أدخل إيميل ورقم هاتف صحيحين.");
+            }
+        
+        });
+        </script>
+        
+
+<ul>
+    <p class="mes">
+        مرحبًا بكم في مطعم تِست ه(Taste House)،<br></li>
+        الوجهة المثالية لعشّاق المذاق الأصيل والتجربة الفريدة<br></li>
+ نحن نؤمن بأن الاوس طعام ليس مجرد وجبة، بل هو رحلة,<br></li>
+مليئة بالنكهات والذكريات.<br></li>
+يحرص طهاتنا على اختيار أجود المكونات <br></li>
+الطازجة يوميًا لتحضير أطتجمع بين الأصالة والابتكار<br></li>
+ لتمنحكم تجربة لا تُنسى في كل مرة تزوروننا فيها.<br></li>
+نقدم في مطعمنا تشكيلة واسعة من الأطباق الشرقية والغربية، بالإضافة<br></li>
+ إلباق ى الحلويات والمشروبات المميزة التي تُرضي جميع الأذواق.<br></li>
+أجواؤنا الدافئة وخدمتنا الودودة تجعل من كل زيارة لحظة خاصة، سواء<br></li>
+ كنت مع العائلة، أو الأصدقاء، أو في لقاء عمل.<br></li>
+في Taste House، نسعى لأن نجعل كل طبق يحمل قصة من الشغف والإتقان، لأننا نؤمن أن الطعام </li>
+الجيد يصنع السعادة ويجمع الناس.<br></li>
+ندعوك لتجربة طعامنا الفريد، والاستمتاع<br></li>
+<i> تفوق التوقعا</i> بمذاق لا يُنسى وخدمةت.</li>
+    </p>
+
+    <pre>
+       <i>how are you</i> 
+           good moorning
+                i wish you be good
+    </pre>
+
+
+
+    <ol width="10">
+        <li><img src="Fod.jpeg" width="200"></li>
+        <li> <img src="kml.jpeg" width="200"><img src="gdf.jpeg" width="200"></li>
+       
+        <li> <img src="lkj.jpeg" width="200"><img src="food.jpeg"  width="200"></li>
+      </ol>
+    
+
+    <table border="1" style="background-color: black; color: white;" font-size: larger;>
+        <tr><th colspan="2" style="font-size: 70px;;">menu</th></tr>
+        <tr><th bgcolor="white" style="color: black;">The Food</th><th style="color: black;"  bgcolor="white" >The Price</th></tr>
+        <tr><td>Spaghetti</td><td>500$</td></tr>
+        <tr><td>Lasagna</td><td>230$</td></tr>
+        <tr><td>Pizza</td><td>200$</td></tr>
+        <tr><td>Beef Steak</td><td>130%</td></tr>
+        <tr><td>Fried Fish</td><td>300$</td></tr>
+        <tr><td>Burger</td><td>540$</td></tr>
+        <tr><td>Kebab</td><td>450$</td></tr>
+        <tr><td>Meatballs</td><td>50$</td></tr>
+        <tr><td>Shrimp</td><td>100$</td></tr>
+
+</table> <pre>
+
+
+
+<video src="mvb.mp4" width="550" controls></video></pre>
+
+<ul>
+<p class="num">
+   <i>welcome</i> to Taste House Restaurant, the perfect destination for food lovers who<br>
+     seek authentic flavors and a unique dining experience.<br>
+meal — it’s a j    We believe that food is not just a ourney <br>
+filled with taste, passion, and unforgettable memories.<br>
+    Our chefs carefully select the finest fresh ingredients <br>
+    every day to craft dishes that combine tradition with<br> 
+    creativity, offering you a dining experience you’ll always remember.<br>
+    At Taste House, we serve a wide variety of Eastern and<br>
+     Western dishes, along with delightful desserts and signature drinks that satisfy every taste.<br>
+   With our cozy atmosphere and friendly service, every visit<br>
+    We strive to make every plate tell a story of passion and perfection, because we truly<br>
+   believe that great food creates happiness and brings people together.<br>
+   > Join us and discover a flavor that will stay in your memory long after the last bite.<br>
+</p>
+</ul>
+
+
+
+
+</body>
+</html>

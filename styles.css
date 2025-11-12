@@ -1,0 +1,38 @@
+h1{
+    color: forestgreen;
+}
+
+.mes{
+color: black;
+    font-weight:bold ;
+    font-size: 30px;
+}
+
+.num{
+    color: black;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+html{
+    background-color: rgb(233, 224, 255);
+}
+.nim{
+    color: white;
+}
+input{
+    color: white;
+    background-color: black;
+}
+table {
+    font-size: 70px;
+}
+body{
+    background-size: 10px;
+    font-size: 10px;
+}
+.be{
+ list-style-type:disc;
+ font-size:20px;
+
+}
